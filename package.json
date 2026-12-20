@@ -1,0 +1,1 @@
+{"description":"Fastest bulk IBAN checksum validator in Node: single-pass byte scan, table-driven mod-97.","engines":{"node":">=22"},"name":"iban-validator-20261220","private":true,"type":"module"}
